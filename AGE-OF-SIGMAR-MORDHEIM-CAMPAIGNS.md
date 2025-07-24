@@ -1,7 +1,3 @@
-# AGE OF SIGMAR MORDHEIM CAMPAIGNS
-
----
-
 # Introduction 
 
 A custom campaign ruleset using the standard rules for Age of Sigmar, Path to glory: Ascension, the Skirmish ruleset & some house rules.
